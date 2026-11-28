@@ -1,0 +1,792 @@
+/* ============================================================
+   勇者之路 2 超级版 Wiki — Terraria Wiki 风格样式表
+   ============================================================ */
+:root {
+  --font-sans: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "Consolas", monospace;
+}
+
+/* 经典泰拉瑞亚森林羊皮纸主题 */
+[data-theme="forest"] {
+  --bg-page: #ece8dc;
+  --bg-surface: #f7f4eb;
+  --bg-surface-2: #efeadd;
+  --bg-sidebar: #202c24;
+  --bg-sidebar-hover: #2c3d31;
+  --bg-sidebar-active: #39523f;
+  --bg-header: #e2dccb;
+  --bg-table-head: #2e4a36;
+  --bg-table-stripe: #f1ede2;
+  --bg-table-hover: #e5efe3;
+  --bg-infobox: #f3efe4;
+  --bg-infobox-head: #2e4a36;
+  --bg-slot: #233029;
+  --border-main: #b7b09c;
+  --border-strong: #6b7d65;
+  --border-infobox: #506b54;
+  --text-main: #222621;
+  --text-muted: #5a6258;
+  --text-sidebar: #dce6dc;
+  --text-head: #ffffff;
+  --accent: #2c6e3d;
+  --accent-gold: #b87c14;
+  --link: #1f648a;
+  --shadow: 0 2px 8px rgba(24, 34, 24, 0.12);
+}
+
+/* 腐化/地下暗夜主题 */
+[data-theme="dungeon"] {
+  --bg-page: #11161b;
+  --bg-surface: #182026;
+  --bg-surface-2: #1f2931;
+  --bg-sidebar: #0c1014;
+  --bg-sidebar-hover: #1a232b;
+  --bg-sidebar-active: #25333f;
+  --bg-header: #141b21;
+  --bg-table-head: #233340;
+  --bg-table-stripe: #151c22;
+  --bg-table-hover: #212e39;
+  --bg-infobox: #19222a;
+  --bg-infobox-head: #263846;
+  --bg-slot: #10161b;
+  --border-main: #2d3b46;
+  --border-strong: #465b6b;
+  --border-infobox: #486173;
+  --text-main: #e3e8ec;
+  --text-muted: #93a3b0;
+  --text-sidebar: #d4dee6;
+  --text-head: #f5f7fa;
+  --accent: #4fb36b;
+  --accent-gold: #f0b949;
+  --link: #68b8e8;
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+
+/* 品质色 */
+:root {
+  --q-0: #ffffff;
+  --q-1: #66ff00;
+  --q-2: #3399ff;
+  --q-3: #ff0099;
+  --q-4: #ff9900;
+}
+[data-theme="forest"] {
+  --q-0-text: #4b5563;
+  --q-1-text: #15803d;
+  --q-2-text: #1d4ed8;
+  --q-3-text: #be185d;
+  --q-4-text: #c2410c;
+}
+[data-theme="dungeon"] {
+  --q-0-text: #f3f4f6;
+  --q-1-text: #66ff00;
+  --q-2-text: #55aaff;
+  --q-3-text: #ff4db8;
+  --q-4-text: #ffaa22;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.55;
+}
+
+.wiki-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* 左侧边栏 */
+.wiki-sidebar {
+  width: 248px;
+  flex-shrink: 0;
+  background: var(--bg-sidebar);
+  color: var(--text-sidebar);
+  display: flex;
+  flex-direction: column;
+  border-right: 3px solid var(--border-strong);
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 40;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.brand-crest {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #3c6e47, #1f3c26);
+  border: 2px solid #d4a64a;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+.brand-title {
+  font-weight: 700;
+  font-size: 15px;
+  color: #f4e4b8;
+}
+.brand-sub {
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: #97b09d;
+}
+
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 8px;
+}
+
+.nav-group-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #88a08e;
+  padding: 10px 10px 4px;
+}
+
+.nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 10px;
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--text-sidebar);
+  font-size: 13.5px;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s;
+}
+.nav-item:hover { background: var(--bg-sidebar-hover); }
+.nav-item.active {
+  background: var(--bg-sidebar-active);
+  color: #ffe399;
+  font-weight: 600;
+  box-shadow: inset 3px 0 0 #e6b84c;
+}
+.nav-badge {
+  margin-left: auto;
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.sidebar-footer {
+  padding: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 12px;
+  color: #9fb3a5;
+}
+.credit-note { font-size: 11px; opacity: 0.8; margin-top: 2px; }
+
+/* 主区 */
+.wiki-main-wrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.wiki-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg-header);
+  border-bottom: 2px solid var(--border-main);
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-main);
+  color: var(--text-main);
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.search-box {
+  position: relative;
+  flex: 1;
+  max-width: 560px;
+  display: flex;
+  align-items: center;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 0 10px;
+}
+.search-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--text-main);
+  padding: 8px;
+  font-size: 14px;
+  outline: none;
+}
+.search-kbd {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-main);
+  color: var(--text-muted);
+}
+
+.search-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-strong);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  max-height: 360px;
+  overflow-y: auto;
+  z-index: 60;
+}
+.search-result-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid var(--border-main);
+}
+.search-result-item:hover { background: var(--bg-table-hover); }
+.search-result-meta { margin-left: auto; font-size: 12px; color: var(--text-muted); }
+
+.topbar-actions { margin-left: auto; display: flex; gap: 8px; }
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.theme-toggle:hover { background: var(--bg-surface-2); }
+
+/* 工作区：主内容 + 右侧 Infobox */
+.wiki-workspace {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1520px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.wiki-content {
+  flex: 1;
+  min-width: 0;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-main);
+  border-radius: 6px;
+  padding: 22px 26px;
+  box-shadow: var(--shadow);
+}
+
+/* 维基标题与提示框 (Terraria Notice Box) */
+.wiki-h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  border-bottom: 2px solid var(--border-strong);
+  padding-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.wiki-lead {
+  color: var(--text-muted);
+  margin: 0 0 18px;
+  font-size: 14px;
+}
+.wiki-h2 {
+  margin: 24px 0 10px;
+  font-size: 18px;
+  border-bottom: 1px solid var(--border-main);
+  padding-bottom: 5px;
+  color: var(--text-main);
+}
+
+.notice-box {
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-main);
+  border-left: 5px solid var(--accent-gold);
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  font-size: 13.5px;
+}
+.notice-box.info { border-left-color: var(--accent); }
+
+/* 首页快捷卡片 */
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 16px 0 24px;
+}
+.portal-card {
+  background: var(--bg-surface-2);
+  border: 1.5px solid var(--border-main);
+  border-radius: 6px;
+  padding: 14px;
+  cursor: pointer;
+  transition: transform 0.12s, border-color 0.12s;
+}
+.portal-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+}
+.portal-card-title { font-weight: 700; font-size: 15px; margin-bottom: 4px; }
+.portal-card-desc { font-size: 12.5px; color: var(--text-muted); }
+
+/* 筛选条 */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-main);
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+.filter-bar select, .filter-bar input {
+  padding: 6px 10px;
+  border: 1px solid var(--border-main);
+  border-radius: 4px;
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-size: 13px;
+}
+.filter-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.pill-btn {
+  padding: 5px 11px;
+  border: 1px solid var(--border-main);
+  border-radius: 14px;
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.pill-btn.active {
+  background: var(--bg-table-head);
+  color: #fff;
+  border-color: var(--bg-table-head);
+}
+
+/* Terraria Wiki 标准表格 */
+.table-wrap { overflow-x: auto; }
+table.terraria {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  border: 1.5px solid var(--border-strong);
+}
+table.terraria thead th {
+  background: var(--bg-table-head);
+  color: var(--text-head);
+  padding: 9px 10px;
+  text-align: left;
+  font-weight: 600;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  white-space: nowrap;
+  user-select: none;
+}
+table.terraria thead th.sortable { cursor: pointer; }
+table.terraria thead th.sortable:hover { filter: brightness(1.15); }
+table.terraria tbody tr { background: var(--bg-surface); }
+table.terraria tbody tr:nth-child(even) { background: var(--bg-table-stripe); }
+table.terraria tbody tr:hover { background: var(--bg-table-hover); cursor: pointer; }
+table.terraria tbody tr.selected-row {
+  outline: 2px solid var(--accent-gold);
+  background: var(--bg-table-hover);
+}
+table.terraria td {
+  padding: 8px 10px;
+  border: 1px solid var(--border-main);
+  vertical-align: middle;
+}
+
+.item-cell {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.item-icon-slot {
+  width: 34px;
+  height: 34px;
+  border-radius: 5px;
+  background: var(--bg-slot);
+  border: 1.5px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.item-icon-slot img {
+  width: 28px;
+  height: 28px;
+  image-rendering: pixelated;
+  object-fit: contain;
+}
+
+.tag {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border-main);
+}
+.tag.shop { border-color: #22c55e; color: #16a34a; }
+.tag.box { border-color: #a855f7; color: #9333ea; }
+.tag.boss { border-color: #f59e0b; color: #d97706; }
+.tag.paused { border-color: #ef4444; color: #dc2626; }
+
+/* 右侧 Terraria Infobox */
+.wiki-infobox-panel {
+  width: 340px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 76px;
+  max-height: calc(100vh - 96px);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+}
+
+.infobox-empty, .infobox-card {
+  background: var(--bg-infobox);
+  border: 2px solid var(--border-infobox);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.infobox-empty {
+  padding: 28px 18px;
+  text-align: center;
+  color: var(--text-muted);
+}
+.infobox-empty-icon { font-size: 34px; margin-bottom: 8px; }
+
+.infobox-header {
+  background: var(--bg-infobox-head);
+  color: #fff;
+  padding: 11px 14px;
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.infobox-id { font-family: var(--font-mono); font-size: 12px; opacity: 0.85; }
+
+.infobox-showcase {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 14px 12px;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.06), transparent);
+  border-bottom: 1px solid var(--border-main);
+}
+.infobox-big-slot {
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  background: var(--bg-slot);
+  border: 2.5px solid var(--border-strong);
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+}
+.infobox-big-slot img {
+  width: 56px;
+  height: 56px;
+  image-rendering: pixelated;
+  object-fit: contain;
+}
+
+.quality-tabs {
+  display: flex;
+  gap: 5px;
+  margin-top: 4px;
+}
+.q-btn {
+  padding: 3px 9px;
+  border-radius: 4px;
+  border: 1.5px solid var(--border-main);
+  background: var(--bg-surface);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.q-btn.active { box-shadow: 0 0 0 2px var(--accent-gold); }
+
+.infobox-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.infobox-table th, .infobox-table td {
+  padding: 7px 11px;
+  border-bottom: 1px solid var(--border-main);
+  text-align: left;
+  vertical-align: top;
+}
+.infobox-table th {
+  width: 92px;
+  color: var(--text-muted);
+  font-weight: 600;
+  background: rgba(0, 0, 0, 0.03);
+}
+.infobox-quote {
+  margin: 10px 12px;
+  padding: 8px 10px;
+  border-left: 3px solid var(--accent-gold);
+  background: var(--bg-surface-2);
+  font-style: italic;
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+/* 套装卡片 & 共鸣模拟器 */
+.set-card {
+  border: 1.5px solid var(--border-main);
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  background: var(--bg-surface-2);
+}
+.set-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.set-pieces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.piece-chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-main);
+  font-size: 12.5px;
+  cursor: pointer;
+}
+.piece-chip:hover { border-color: var(--accent); }
+
+.sim-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin: 12px 0;
+}
+.sim-field label { display: block; font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
+.sim-field select { width: 100%; padding: 6px 8px; border-radius: 4px; border: 1px solid var(--border-main); background: var(--bg-surface); color: var(--text-main); }
+
+.sim-result {
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+
+/* Boss Wiki 卡片网格与头像 */
+.boss-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+.boss-card {
+  background: var(--bg-surface-2);
+  border: 1.5px solid var(--border-main);
+  border-radius: 6px;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: transform 0.12s, border-color 0.12s;
+}
+.boss-card:hover { transform: translateY(-2px); border-color: var(--accent-gold); }
+.boss-card.selected-boss { border-color: var(--accent-gold); box-shadow: 0 0 0 2px rgba(212, 166, 74, 0.35); }
+.boss-card-top {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.boss-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 6px;
+  background: var(--bg-slot);
+  border: 2px solid var(--accent-gold);
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.boss-skill-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 6px;
+}
+.boss-skill-pill {
+  font-size: 11.5px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-main);
+}
+.infobox-boss-avatar {
+  width: 92px;
+  height: 92px;
+  border-radius: 8px;
+  background: var(--bg-slot);
+  border: 2.5px solid var(--accent-gold);
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+/* 分支与三难度切换条 */
+.boss-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--bg-surface-2);
+  border: 1.5px solid var(--border-main);
+  border-radius: 6px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+.branch-tabs, .diff-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.branch-btn {
+  padding: 6px 14px;
+  border-radius: 5px;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+.branch-btn.active {
+  background: var(--bg-table-head);
+  color: #fff;
+  border-color: var(--bg-table-head);
+}
+.diff-btn {
+  padding: 6px 13px;
+  border-radius: 5px;
+  border: 2px solid var(--border-main);
+  background: var(--bg-surface);
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+}
+.diff-btn.normal.active { background: #15803d; color: #fff; border-color: #22c55e; }
+.diff-btn.expert.active { background: #c2410c; color: #fff; border-color: #f97316; }
+.diff-btn.master.active { background: #991b1b; color: #fff; border-color: #ef4444; box-shadow: 0 0 10px rgba(239, 68, 68, 0.35); }
+
+.diff-banner {
+  font-size: 12.5px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border-left: 5px solid;
+  background: var(--bg-surface);
+}
+.diff-banner.normal { border-left-color: #22c55e; }
+.diff-banner.expert { border-left-color: #f97316; }
+.diff-banner.master { border-left-color: #ef4444; }
+
+.tips-box {
+  margin-top: 8px;
+  padding: 7px 10px;
+  border-radius: 4px;
+  background: rgba(212, 166, 74, 0.12);
+  border-left: 3px solid var(--accent-gold);
+  font-size: 12.5px;
+}
+
+.hidden { display: none !important; }
+
+/* 响应式 */
+@media (max-width: 1120px) {
+  .wiki-infobox-panel {
+    position: fixed;
+    right: 16px;
+    top: 70px;
+    bottom: 16px;
+    z-index: 55;
+    overflow-y: auto;
+    display: none;
+  }
+  .wiki-infobox-panel.open { display: block; }
+  .infobox-backdrop:not(.hidden) {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 50;
+  }
+}
+
+@media (max-width: 820px) {
+  .wiki-sidebar {
+    position: fixed;
+    left: -260px;
+    transition: left 0.2s;
+  }
+  .wiki-sidebar.open { left: 0; }
+  .mobile-menu-btn { display: inline-block; }
+  .wiki-workspace { padding: 12px; }
+  .wiki-content { padding: 14px; }
+}

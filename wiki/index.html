@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="forest">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>勇者之路 2 超级版 Wiki — 装备图鉴与攻略百科</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wiki-shell">
+    <!-- 左侧维基导航栏 -->
+    <aside class="wiki-sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-crest">⚔️</div>
+        <div class="brand-text">
+          <div class="brand-title">勇者之路 2 超级版</div>
+          <div class="brand-sub">TERRARIA-STYLE WIKI</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" id="sidebarNav">
+        <div class="nav-group-label">核心导航</div>
+        <button class="nav-item active" data-tab="home">
+          <span class="nav-ico">🏠</span><span>维基首页</span>
+        </button>
+        <button class="nav-item" data-tab="items">
+          <span class="nav-ico">📦</span><span>全量装备图鉴</span>
+          <span class="nav-badge" id="badgeAll">142</span>
+        </button>
+        <button class="nav-item" data-tab="weapons">
+          <span class="nav-ico">⚔️</span><span>武器库（剑 / 杖）</span>
+        </button>
+        <button class="nav-item" data-tab="sets">
+          <span class="nav-ico">🛡️</span><span>套装百科 &amp; 共鸣模拟</span>
+        </button>
+        <button class="nav-item" data-tab="amulets">
+          <span class="nav-ico">🔮</span><span>大师护符 &amp; 消耗品</span>
+        </button>
+        <button class="nav-item" data-tab="bosses">
+          <span class="nav-ico">👹</span><span>首领图鉴 (Boss)</span>
+          <span class="nav-badge" id="badgeBosses">17</span>
+        </button>
+
+        <div class="nav-group-label">攻略与机制</div>
+        <button class="nav-item" data-tab="progression">
+          <span class="nav-ico">📈</span><span>阶段开荒配装</span>
+        </button>
+        <button class="nav-item" data-tab="bloodline">
+          <span class="nav-ico">🐺</span><span>狼族血脉攻略</span>
+        </button>
+        <button class="nav-item" data-tab="drops">
+          <span class="nav-ico">🗺️</span><span>关卡掉落 &amp; 摩根指南</span>
+        </button>
+        <button class="nav-item" data-tab="mechanics">
+          <span class="nav-ico">🔥</span><span>战斗状态与词条公式</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="credit-box">
+          <div>维护：<strong>KinMan谨漫</strong></div>
+          <div class="credit-note">数据同步自游戏源码与配置表</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 主内容与右侧 Infobox 区域 -->
+    <div class="wiki-main-wrap">
+      <!-- 顶部栏 -->
+      <header class="wiki-topbar">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="菜单">☰</button>
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input
+            type="text"
+            id="globalSearch"
+            placeholder="搜索装备、武器、套装、Boss 或词条… (按 / 聚焦)"
+            autocomplete="off"
+          />
+          <kbd class="search-kbd">/</kbd>
+          <div class="search-dropdown hidden" id="searchDropdown"></div>
+        </div>
+        <div class="topbar-actions">
+          <button class="theme-toggle" id="themeToggle" title="切换羊皮纸 / 暗夜地牢主题">
+            <span id="themeIcon">🌙</span>
+            <span id="themeLabel">暗夜模式</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="wiki-workspace">
+        <!-- 主页面容器 -->
+        <main class="wiki-content" id="mainContent">
+          <!-- 动态渲染 -->
+        </main>
+
+        <!-- 右侧 Terraria Wiki 风格 Infobox -->
+        <aside class="wiki-infobox-panel" id="infoboxPanel">
+          <div class="infobox-empty" id="infoboxEmpty">
+            <div class="infobox-empty-icon">📜</div>
+            <h3>物品信息框 (Infobox)</h3>
+            <p>点击任意装备、武器、护符或套装部件，即可在此查看泰拉瑞亚维基风格的完整属性、品质价格与掉落出处。</p>
+          </div>
+          <div class="infobox-card hidden" id="infoboxCard"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- 移动端 Infobox 遮罩 -->
+  <div class="infobox-backdrop hidden" id="infoboxBackdrop"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
