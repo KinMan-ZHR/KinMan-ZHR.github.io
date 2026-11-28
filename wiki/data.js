@@ -464,41 +464,6 @@ window.WIKI_DATA = {
       ]
     },
     {
-      "id": 7,
-      "name": "黄金锯剑",
-      "iconFrame": 101,
-      "realIcon": "assets/frames/frame_101.png",
-      "basePrice": 3400,
-      "desc": "金子打造的锯剑，似乎挺值钱",
-      "reqLevel": 66,
-      "slot": "剑",
-      "setId": null,
-      "baseStats": [
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 90,
-          "isPct": false,
-          "display": "90"
-        },
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 111,
-          "isPct": false,
-          "display": "111"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv66～Lv76 怪物）"
-      ]
-    },
-    {
       "id": 8,
       "name": "地裂战斧",
       "iconFrame": 103,
@@ -707,76 +672,6 @@ window.WIKI_DATA = {
       "paused": false,
       "sources": [
         "影月城 · 鬼忍（Lv63）"
-      ]
-    },
-    {
-      "id": 14,
-      "name": "黄金摄魂剑",
-      "iconFrame": 117,
-      "realIcon": "assets/frames/frame_117.png",
-      "basePrice": 4490,
-      "desc": "闪耀着光芒的纯金大剑",
-      "reqLevel": 75,
-      "slot": "剑",
-      "setId": null,
-      "baseStats": [
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 140,
-          "isPct": false,
-          "display": "140"
-        },
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 173,
-          "isPct": false,
-          "display": "173"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv75～Lv85 怪物）"
-      ]
-    },
-    {
-      "id": 15,
-      "name": "月之精华·剑",
-      "iconFrame": 119,
-      "realIcon": "assets/frames/frame_119.png",
-      "basePrice": 4070,
-      "desc": "明星勇者专属活动武器",
-      "reqLevel": 70,
-      "slot": "剑",
-      "setId": null,
-      "baseStats": [
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 127,
-          "isPct": false,
-          "display": "127"
-        },
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 156,
-          "isPct": false,
-          "display": "156"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": true,
-      "sources": [
-        "明星勇者专属活动武器（当前暂停新增掉落）"
       ]
     },
     {
@@ -990,41 +885,6 @@ window.WIKI_DATA = {
       ]
     },
     {
-      "id": 107,
-      "name": "黄金权杖",
-      "iconFrame": 102,
-      "realIcon": "assets/frames/frame_102.png",
-      "basePrice": 3400,
-      "desc": "发着暗淡的光芒的魔杖",
-      "reqLevel": 66,
-      "slot": "杖",
-      "setId": null,
-      "baseStats": [
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 138,
-          "isPct": false,
-          "display": "138"
-        },
-        {
-          "id": 10,
-          "name": "暴击率",
-          "value": 0.075,
-          "isPct": true,
-          "display": "7.5%"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv66～Lv76 怪物）"
-      ]
-    },
-    {
       "id": 108,
       "name": "魔魂",
       "iconFrame": 104,
@@ -1233,76 +1093,6 @@ window.WIKI_DATA = {
       "paused": false,
       "sources": [
         "影月城 · 鬼忍（Lv63）"
-      ]
-    },
-    {
-      "id": 114,
-      "name": "黄金摄魂杖",
-      "iconFrame": 118,
-      "realIcon": "assets/frames/frame_118.png",
-      "basePrice": 4490,
-      "desc": "震慑灵魂的黄金圣器",
-      "reqLevel": 75,
-      "slot": "杖",
-      "setId": null,
-      "baseStats": [
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 216,
-          "isPct": false,
-          "display": "216"
-        },
-        {
-          "id": 10,
-          "name": "暴击率",
-          "value": 0.1092,
-          "isPct": true,
-          "display": "10.92%"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv75～Lv85 怪物）"
-      ]
-    },
-    {
-      "id": 115,
-      "name": "月之精华·杖",
-      "iconFrame": 120,
-      "realIcon": "assets/frames/frame_120.png",
-      "basePrice": 4070,
-      "desc": "明星勇者专属活动武器",
-      "reqLevel": 70,
-      "slot": "杖",
-      "setId": null,
-      "baseStats": [
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 196,
-          "isPct": false,
-          "display": "196"
-        },
-        {
-          "id": 10,
-          "name": "暴击率",
-          "value": 0.1027,
-          "isPct": true,
-          "display": "10.27%"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": true,
-      "sources": [
-        "明星勇者专属活动武器（当前暂停新增掉落）"
       ]
     },
     {
@@ -1726,41 +1516,6 @@ window.WIKI_DATA = {
       ]
     },
     {
-      "id": 206,
-      "name": "黄金铠",
-      "iconFrame": 81,
-      "realIcon": "assets/frames/frame_81.svg",
-      "basePrice": 3010,
-      "desc": "古旧的黄金铠甲",
-      "reqLevel": 67,
-      "slot": "上衣",
-      "setId": "gold",
-      "baseStats": [
-        {
-          "id": 2,
-          "name": "魔法上限",
-          "value": 291,
-          "isPct": false,
-          "display": "291"
-        },
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 66,
-          "isPct": false,
-          "display": "66"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv67～Lv77 怪物）"
-      ]
-    },
-    {
       "id": 301,
       "name": "骑士护腿",
       "iconFrame": 22,
@@ -1933,41 +1688,6 @@ window.WIKI_DATA = {
       "paused": false,
       "sources": [
         "传说盲盒（9,600 金币，1/7 概率）"
-      ]
-    },
-    {
-      "id": 306,
-      "name": "黄金护腿",
-      "iconFrame": 82,
-      "realIcon": "assets/frames/frame_82.svg",
-      "basePrice": 2720,
-      "desc": "古旧的黄金护腿",
-      "reqLevel": 66,
-      "slot": "裤子",
-      "setId": "gold",
-      "baseStats": [
-        {
-          "id": 1,
-          "name": "生命上限",
-          "value": 786,
-          "isPct": false,
-          "display": "786"
-        },
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 42,
-          "isPct": false,
-          "display": "42"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv66～Lv76 怪物）"
       ]
     },
     {
@@ -2146,41 +1866,6 @@ window.WIKI_DATA = {
       ]
     },
     {
-      "id": 406,
-      "name": "黄金靴",
-      "iconFrame": 83,
-      "realIcon": "assets/frames/frame_83.svg",
-      "basePrice": 2220,
-      "desc": "古旧的黄金长靴",
-      "reqLevel": 65,
-      "slot": "鞋子",
-      "setId": "gold",
-      "baseStats": [
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 33,
-          "isPct": false,
-          "display": "33"
-        },
-        {
-          "id": 9,
-          "name": "闪避率",
-          "value": 0.0745,
-          "isPct": true,
-          "display": "7.45%"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv65～Lv75 怪物）"
-      ]
-    },
-    {
       "id": 501,
       "name": "铜质指环",
       "iconFrame": 32,
@@ -2356,41 +2041,6 @@ window.WIKI_DATA = {
       ]
     },
     {
-      "id": 506,
-      "name": "黄金戒指",
-      "iconFrame": 84,
-      "realIcon": "assets/frames/frame_84.svg",
-      "basePrice": 2390,
-      "desc": "古旧的黄金戒指",
-      "reqLevel": 64,
-      "slot": "戒指",
-      "setId": "gold",
-      "baseStats": [
-        {
-          "id": 2,
-          "name": "魔法上限",
-          "value": 160,
-          "isPct": false,
-          "display": "160"
-        },
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 32,
-          "isPct": false,
-          "display": "32"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv64～Lv74 怪物）"
-      ]
-    },
-    {
       "id": 601,
       "name": "部族项链",
       "iconFrame": 37,
@@ -2563,41 +2213,6 @@ window.WIKI_DATA = {
       "paused": false,
       "sources": [
         "传说盲盒（9,600 金币，1/7 概率）"
-      ]
-    },
-    {
-      "id": 606,
-      "name": "黄金勋章",
-      "iconFrame": 85,
-      "realIcon": "assets/frames/frame_85.svg",
-      "basePrice": 3320,
-      "desc": "古旧的黄金项链",
-      "reqLevel": 68,
-      "slot": "项链",
-      "setId": "gold",
-      "baseStats": [
-        {
-          "id": 1,
-          "name": "生命上限",
-          "value": 533,
-          "isPct": false,
-          "display": "533"
-        },
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 40,
-          "isPct": false,
-          "display": "40"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv68～Lv78 怪物）"
       ]
     },
     {
@@ -2850,41 +2465,6 @@ window.WIKI_DATA = {
       "paused": false,
       "sources": [
         "普通装备掉落池（Lv70～Lv80 怪物）"
-      ]
-    },
-    {
-      "id": 228,
-      "name": "真·黄金战甲",
-      "iconFrame": 86,
-      "realIcon": "assets/frames/frame_86.png",
-      "basePrice": 3390,
-      "desc": "黄金骑士团的圣物--黄金战甲",
-      "reqLevel": 68,
-      "slot": "上衣",
-      "setId": "true_gold",
-      "baseStats": [
-        {
-          "id": 2,
-          "name": "魔法上限",
-          "value": 386,
-          "isPct": false,
-          "display": "386"
-        },
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 88,
-          "isPct": false,
-          "display": "88"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv68～Lv78 怪物）"
       ]
     },
     {
@@ -3177,41 +2757,6 @@ window.WIKI_DATA = {
       ]
     },
     {
-      "id": 328,
-      "name": "真·黄金护腿",
-      "iconFrame": 87,
-      "realIcon": "assets/frames/frame_87.png",
-      "basePrice": 2930,
-      "desc": "黄金骑士团的圣物--黄金护腿",
-      "reqLevel": 65,
-      "slot": "裤子",
-      "setId": "true_gold",
-      "baseStats": [
-        {
-          "id": 1,
-          "name": "生命上限",
-          "value": 998,
-          "isPct": false,
-          "display": "998"
-        },
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 54,
-          "isPct": false,
-          "display": "54"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv65～Lv75 怪物）"
-      ]
-    },
-    {
       "id": 329,
       "name": "真·饿狼护腿",
       "iconFrame": 67,
@@ -3495,41 +3040,6 @@ window.WIKI_DATA = {
       "paused": false,
       "sources": [
         "普通装备掉落池（Lv70～Lv80 怪物）"
-      ]
-    },
-    {
-      "id": 428,
-      "name": "真·黄金长靴",
-      "iconFrame": 88,
-      "realIcon": "assets/frames/frame_88.png",
-      "basePrice": 2230,
-      "desc": "黄金骑士团的圣物--黄金长靴",
-      "reqLevel": 61,
-      "slot": "鞋子",
-      "setId": "true_gold",
-      "baseStats": [
-        {
-          "id": 4,
-          "name": "防御力",
-          "value": 39,
-          "isPct": false,
-          "display": "39"
-        },
-        {
-          "id": 9,
-          "name": "闪避率",
-          "value": 0.09165,
-          "isPct": true,
-          "display": "9.16%"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv61～Lv71 怪物）"
       ]
     },
     {
@@ -3821,41 +3331,6 @@ window.WIKI_DATA = {
       ]
     },
     {
-      "id": 528,
-      "name": "真·黄金魔戒",
-      "iconFrame": 89,
-      "realIcon": "assets/frames/frame_89.png",
-      "basePrice": 2570,
-      "desc": "黄金骑士团的圣物--黄金魔戒",
-      "reqLevel": 63,
-      "slot": "戒指",
-      "setId": "true_gold",
-      "baseStats": [
-        {
-          "id": 2,
-          "name": "魔法上限",
-          "value": 203,
-          "isPct": false,
-          "display": "203"
-        },
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 41,
-          "isPct": false,
-          "display": "41"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv63～Lv73 怪物）"
-      ]
-    },
-    {
       "id": 529,
       "name": "真·饿狼指环",
       "iconFrame": 69,
@@ -4112,41 +3587,6 @@ window.WIKI_DATA = {
       "reqLevel": 70,
       "slot": "项链",
       "setId": "adventurer",
-      "baseStats": [
-        {
-          "id": 1,
-          "name": "生命上限",
-          "value": 726,
-          "isPct": false,
-          "display": "726"
-        },
-        {
-          "id": 3,
-          "name": "攻击力",
-          "value": 54,
-          "isPct": false,
-          "display": "54"
-        }
-      ],
-      "greenTrait": null,
-      "inShop": false,
-      "inKingBox": false,
-      "inLegendBox": false,
-      "paused": false,
-      "sources": [
-        "普通装备掉落池（Lv70～Lv80 怪物）"
-      ]
-    },
-    {
-      "id": 628,
-      "name": "真·黄金项链",
-      "iconFrame": 90,
-      "realIcon": "assets/frames/frame_90.png",
-      "basePrice": 3800,
-      "desc": "黄金骑士团的圣物--黄金项链",
-      "reqLevel": 70,
-      "slot": "项链",
-      "setId": "true_gold",
       "baseStats": [
         {
           "id": 1,
@@ -4978,27 +4418,6 @@ window.WIKI_DATA = {
       "fullEffect": "冲刺位移距离 +30%"
     },
     {
-      "id": "gold",
-      "name": "黄金套装",
-      "category": "普通全套（5件）",
-      "tierColor": "#eab308",
-      "pieces": [
-        206,
-        306,
-        406,
-        506,
-        606
-      ],
-      "levelRange": "Lv64 ～ Lv68",
-      "rule": "集齐五件生效（不出售，仅掉落）",
-      "effects": [
-        "防御 +30%，攻击 +20%",
-        "移速 -2"
-      ],
-      "groupEffect": null,
-      "fullEffect": "防御 +30%、攻击 +20%、移速 -2"
-    },
-    {
       "id": "beast",
       "name": "兽王套装",
       "category": "Boss 套装（支持 3+2 混搭）",
@@ -5148,26 +4567,6 @@ window.WIKI_DATA = {
       ],
       "groupEffect": "防具复用忍者效果；首饰闪避后暴击100%、闪避+10%(3秒)",
       "fullEffect": "保留防具与首饰效果，冲刺距离与跳跃高度额外 +20%"
-    },
-    {
-      "id": "true_gold",
-      "name": "真·黄金套装",
-      "category": "稀有套装（5件）",
-      "tierColor": "#f59e0b",
-      "pieces": [
-        228,
-        328,
-        428,
-        528,
-        628
-      ],
-      "levelRange": "Lv61 ～ Lv70",
-      "rule": "无套装附加效果，依靠高额单件基础面板",
-      "effects": [
-        "当前版本无套装附加效果"
-      ],
-      "groupEffect": null,
-      "fullEffect": "无套装附加效果"
     },
     {
       "id": "adventurer",
