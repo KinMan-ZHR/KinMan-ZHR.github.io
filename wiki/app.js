@@ -421,13 +421,17 @@
     });
   }
 
+  function getAcquireChannel(it) {
+    if (it.inShop) return "商店";
+    if (it.inKingBox || it.inLegendBox || it.greenTrait || it.slot === "护符" || it.paused || it.id === 1110) {
+      return "稀有";
+    }
+    return "掉落";
+  }
+
   function itemRowHtml(it) {
-    const tags = [];
-    if (it.inShop && it.id < 1000) tags.push('<span class="tag shop">商店</span>');
-    if (it.inKingBox) tags.push('<span class="tag box">王者盲盒</span>');
-    if (it.inLegendBox) tags.push('<span class="tag box">传说盲盒</span>');
-    if (it.greenTrait) tags.push('<span class="tag boss">特性</span>');
-    if (it.paused) tags.push('<span class="tag paused">暂停</span>');
+    const channel = getAcquireChannel(it);
+    const channelClass = channel === "商店" ? "shop" : channel === "稀有" ? "boss" : "";
 
     const statStr = it.baseStats.map((s) => `${s.name} ${s.display}`).join(" / ") || "—";
     return `
@@ -445,7 +449,7 @@
         <td><strong>Lv.${it.reqLevel}</strong></td>
         <td>${statStr}${it.greenTrait ? `<div style="font-size:12px;color:var(--q-1-text)">★ ${it.greenTrait}</div>` : ""}</td>
         <td>${it.basePrice.toLocaleString()}</td>
-        <td>${tags.join(" ") || '<span class="tag">掉落</span>'}</td>
+        <td><span class="tag ${channelClass}">${channel}</span></td>
       </tr>
     `;
   }
@@ -530,9 +534,7 @@
       if (onlyWeapons && it.slot !== "剑" && it.slot !== "杖") return false;
       if (!onlyWeapons && state.filterSlot !== "全部" && it.slot !== state.filterSlot) return false;
       if (onlyWeapons && state.filterSlot !== "全部" && ["剑", "杖"].includes(state.filterSlot) && it.slot !== state.filterSlot) return false;
-      if (state.filterSource === "商店" && !it.inShop) return false;
-      if (state.filterSource === "盲盒" && !it.inKingBox && !it.inLegendBox) return false;
-      if (state.filterSource === "专武/护符" && !it.greenTrait) return false;
+      if (state.filterSource !== "全部" && getAcquireChannel(it) !== state.filterSource) return false;
       if (state.filterText) {
         const q = state.filterText.toLowerCase();
         const hay = `${it.id} ${it.name} ${it.desc} ${it.greenTrait || ""} ${it.sources.join(" ")}`.toLowerCase();
@@ -562,10 +564,10 @@
             .join("")}
         </div>
         <select id="sourceFilter">
-          <option value="全部" ${state.filterSource === "全部" ? "selected" : ""}>全部来源</option>
-          <option value="商店" ${state.filterSource === "商店" ? "selected" : ""}>商店可购</option>
-          <option value="盲盒" ${state.filterSource === "盲盒" ? "selected" : ""}>王者/传说盲盒</option>
-          <option value="专武/护符" ${state.filterSource === "专武/护符" ? "selected" : ""}>带固定绿词条</option>
+          <option value="全部" ${state.filterSource === "全部" ? "selected" : ""}>全部获取渠道</option>
+          <option value="掉落" ${state.filterSource === "掉落" ? "selected" : ""}>掉落</option>
+          <option value="商店" ${state.filterSource === "商店" ? "selected" : ""}>商店</option>
+          <option value="稀有" ${state.filterSource === "稀有" ? "selected" : ""}>稀有</option>
         </select>
         <input type="text" id="localFilter" placeholder="表内关键字过滤..." value="${state.filterText}" />
       </div>
@@ -579,7 +581,7 @@
               <th class="sortable" data-sort="reqLevel">等级</th>
               <th>基础属性与绿色特性</th>
               <th class="sortable" data-sort="basePrice">基础价</th>
-              <th>标签</th>
+              <th>获取渠道</th>
             </tr>
           </thead>
           <tbody>
